@@ -1,4 +1,4 @@
 /**
- * Class related to {@link org.bukkit.Registry}
+ * 与 {@linkplain org.bukkit.Registry 注册表} 相关的类.
  */
 package org.bukkit.registry;
