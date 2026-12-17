@@ -1,4 +1,4 @@
 /**
- * 与合成配方书相关的类.
+ *  New location for recipe-related classes.
  */
 package org.bukkit.inventory.recipe;
