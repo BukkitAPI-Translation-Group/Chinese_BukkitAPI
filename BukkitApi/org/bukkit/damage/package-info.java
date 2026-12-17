@@ -1,4 +1,4 @@
 /**
- * Classes concerning damage types and sources applicable to living entities.
+ * 生物的伤害类型和伤害来源有关的类
  */
 package org.bukkit.damage;
