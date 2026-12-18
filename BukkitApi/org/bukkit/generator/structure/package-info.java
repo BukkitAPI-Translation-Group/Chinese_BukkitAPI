@@ -1,5 +1,4 @@
 /**
- * Classes to facilitate world {@link org.bukkit.generator.structure.Structure}
- * generation.
+ * 用于在世界中生成 {@linkplain org.bukkit.generator.structure.Structure 结构} 的类.
  */
 package org.bukkit.generator.structure;
