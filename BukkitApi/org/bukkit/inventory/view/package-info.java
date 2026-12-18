@@ -1,6 +1,5 @@
 /**
- * Package for {@link org.bukkit.inventory.InventoryView} child interfaces that
- * house further usability for {@link org.bukkit.inventory.InventoryView}.
+ * 各种物品栏{@link org.bukkit.inventory.InventoryView}的子接口.
  */
 @org.jetbrains.annotations.ApiStatus.Experimental
 package org.bukkit.inventory.view;
