@@ -1,5 +1,5 @@
 /**
- * A Package that contains builders for building InventoryViews.
+ * 与构建InventoryViews相关的类.
  */
 @ApiStatus.Experimental
 package org.bukkit.inventory.view.builder;
